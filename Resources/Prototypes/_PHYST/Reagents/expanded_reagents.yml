@@ -1,0 +1,1110 @@
+# ==========================================================================
+# Alkali metals
+# ==========================================================================
+- type: reagent
+  id: Rubidium
+  name: reagent-name-rubidium
+  group: Elements
+  desc: reagent-desc-rubidium
+  physicalDesc: reagent-physical-desc-shiny
+  flavor: metallic
+  color: "#a8a0b4"
+  specificHeat: 0.36
+  meltingPoint: 39.3
+  boilingPoint: 688.0
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:HealthChange
+        damage:
+          types:
+            Poison: 0.5
+
+- type: reagent
+  id: Caesium
+  name: reagent-name-caesium
+  group: Elements
+  desc: reagent-desc-caesium
+  physicalDesc: reagent-physical-desc-shiny
+  flavor: metallic
+  color: "#c9b26b"
+  specificHeat: 0.24
+  meltingPoint: 28.4
+  boilingPoint: 671.0
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:HealthChange
+        damage:
+          types:
+            Poison: 0.5
+
+# ==========================================================================
+# Alkaline earth metals
+# ==========================================================================
+- type: reagent
+  id: Beryllium
+  name: reagent-name-beryllium
+  group: Elements
+  desc: reagent-desc-beryllium
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#9aa5a1"
+  specificHeat: 1.82
+  meltingPoint: 1287.0
+  boilingPoint: 2469.0
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:HealthChange
+        damage:
+          types:
+            Poison: 1.5
+
+- type: reagent
+  id: Magnesium
+  name: reagent-name-magnesium
+  group: Elements
+  desc: reagent-desc-magnesium
+  physicalDesc: reagent-physical-desc-shiny
+  flavor: metallic
+  color: "#c1c6c9"
+  specificHeat: 1.02
+  meltingPoint: 650.0
+  boilingPoint: 1090.0
+
+- type: reagent
+  id: Calcium
+  name: reagent-name-calcium
+  group: Elements
+  desc: reagent-desc-calcium
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#b8b5a8"
+  specificHeat: 0.65
+  meltingPoint: 842.0
+  boilingPoint: 1484.0
+
+- type: reagent
+  id: Strontium
+  name: reagent-name-strontium
+  group: Elements
+  desc: reagent-desc-strontium
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#b0a89a"
+  specificHeat: 0.30
+  meltingPoint: 777.0
+  boilingPoint: 1382.0
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:HealthChange
+        damage:
+          types:
+            Poison: 0.3
+
+- type: reagent
+  id: Barium
+  name: reagent-name-barium
+  group: Elements
+  desc: reagent-desc-barium
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#9c9484"
+  specificHeat: 0.20
+  meltingPoint: 727.0
+  boilingPoint: 1897.0
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:HealthChange
+        damage:
+          types:
+            Poison: 1.0
+
+# ==========================================================================
+# Transition metals
+# ==========================================================================
+- type: reagent
+  id: Scandium
+  name: reagent-name-scandium
+  group: Elements
+  desc: reagent-desc-scandium
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#b7bcc0"
+  specificHeat: 0.57
+  meltingPoint: 1541.0
+  boilingPoint: 2836.0
+
+- type: reagent
+  id: Titanium
+  name: reagent-name-titanium
+  group: Elements
+  desc: reagent-desc-titanium
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#878681"
+  specificHeat: 0.52
+  meltingPoint: 1668.0
+  boilingPoint: 3287.0
+
+- type: reagent
+  id: Vanadium
+  name: reagent-name-vanadium
+  group: Elements
+  desc: reagent-desc-vanadium
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#8f8fa3"
+  specificHeat: 0.49
+  meltingPoint: 1910.0
+  boilingPoint: 3407.0
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:HealthChange
+        damage:
+          types:
+            Poison: 0.4
+
+- type: reagent
+  id: Chromium
+  name: reagent-name-chromium
+  group: Elements
+  desc: reagent-desc-chromium
+  physicalDesc: reagent-physical-desc-shiny
+  flavor: metallic
+  color: "#8d9db6"
+  specificHeat: 0.45
+  meltingPoint: 1907.0
+  boilingPoint: 2671.0
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:HealthChange
+        damage:
+          types:
+            Poison: 0.8
+
+- type: reagent
+  id: Manganese
+  name: reagent-name-manganese
+  group: Elements
+  desc: reagent-desc-manganese
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#9c7a8c"
+  specificHeat: 0.48
+  meltingPoint: 1246.0
+  boilingPoint: 2061.0
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:HealthChange
+        damage:
+          types:
+            Poison: 0.4
+
+- type: reagent
+  id: Cobalt
+  name: reagent-name-cobalt
+  group: Elements
+  desc: reagent-desc-cobalt
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#4a5a8c"
+  specificHeat: 0.42
+  meltingPoint: 1495.0
+  boilingPoint: 2927.0
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:HealthChange
+        damage:
+          types:
+            Poison: 0.6
+
+- type: reagent
+  id: Nickel
+  name: reagent-name-nickel
+  group: Elements
+  desc: reagent-desc-nickel
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#a8a890"
+  specificHeat: 0.44
+  meltingPoint: 1455.0
+  boilingPoint: 2913.0
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:HealthChange
+        damage:
+          types:
+            Poison: 0.5
+
+- type: reagent
+  id: Yttrium
+  name: reagent-name-yttrium
+  group: Elements
+  desc: reagent-desc-yttrium
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#a9b0b5"
+  specificHeat: 0.30
+  meltingPoint: 1526.0
+  boilingPoint: 3345.0
+
+- type: reagent
+  id: Zirconium
+  name: reagent-name-zirconium
+  group: Elements
+  desc: reagent-desc-zirconium
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#9aa3a8"
+  specificHeat: 0.28
+  meltingPoint: 1855.0
+  boilingPoint: 4409.0
+
+- type: reagent
+  id: Niobium
+  name: reagent-name-niobium
+  group: Elements
+  desc: reagent-desc-niobium
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#7f8ba0"
+  specificHeat: 0.27
+  meltingPoint: 2477.0
+  boilingPoint: 4744.0
+
+- type: reagent
+  id: Molybdenum
+  name: reagent-name-molybdenum
+  group: Elements
+  desc: reagent-desc-molybdenum
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#7d8288"
+  specificHeat: 0.25
+  meltingPoint: 2623.0
+  boilingPoint: 4639.0
+
+- type: reagent
+  id: Technetium
+  name: reagent-name-technetium
+  group: Elements
+  desc: reagent-desc-technetium
+  physicalDesc: reagent-physical-desc-glowing
+  flavor: metallic
+  color: "#8fb8a8"
+  specificHeat: 0.21
+  meltingPoint: 2157.0
+  boilingPoint: 4265.0
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:HealthChange
+        damage:
+          types:
+            Radiation: 1.5
+
+- type: reagent
+  id: Ruthenium
+  name: reagent-name-ruthenium
+  group: Elements
+  desc: reagent-desc-ruthenium
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#8a8f96"
+  specificHeat: 0.24
+  meltingPoint: 2334.0
+  boilingPoint: 4150.0
+
+- type: reagent
+  id: Rhodium
+  name: reagent-name-rhodium
+  group: Elements
+  desc: reagent-desc-rhodium
+  physicalDesc: reagent-physical-desc-shiny
+  flavor: metallic
+  color: "#c3c9d1"
+  specificHeat: 0.24
+  meltingPoint: 1964.0
+  boilingPoint: 3695.0
+
+- type: reagent
+  id: Palladium
+  name: reagent-name-palladium
+  group: Elements
+  desc: reagent-desc-palladium
+  physicalDesc: reagent-physical-desc-shiny
+  flavor: metallic
+  color: "#b8b4ac"
+  specificHeat: 0.24
+  meltingPoint: 1554.9
+  boilingPoint: 2963.0
+
+- type: reagent
+  id: Cadmium
+  name: reagent-name-cadmium
+  group: Elements
+  desc: reagent-desc-cadmium
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#9fa8b0"
+  specificHeat: 0.23
+  meltingPoint: 321.1
+  boilingPoint: 767.0
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:HealthChange
+        damage:
+          types:
+            Poison: 1.5
+
+- type: reagent
+  id: Hafnium
+  name: reagent-name-hafnium
+  group: Elements
+  desc: reagent-desc-hafnium
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#8f959b"
+  specificHeat: 0.14
+  meltingPoint: 2233.0
+  boilingPoint: 4603.0
+
+- type: reagent
+  id: Tantalum
+  name: reagent-name-tantalum
+  group: Elements
+  desc: reagent-desc-tantalum
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#6f7a8c"
+  specificHeat: 0.14
+  meltingPoint: 3017.0
+  boilingPoint: 5458.0
+
+- type: reagent
+  id: Tungsten
+  name: reagent-name-tungsten
+  group: Elements
+  desc: reagent-desc-tungsten
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#5c6066"
+  specificHeat: 0.13
+  meltingPoint: 3422.0
+  boilingPoint: 5555.0
+
+- type: reagent
+  id: Rhenium
+  name: reagent-name-rhenium
+  group: Elements
+  desc: reagent-desc-rhenium
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#7a8087"
+  specificHeat: 0.14
+  meltingPoint: 3186.0
+  boilingPoint: 5596.0
+
+- type: reagent
+  id: Osmium
+  name: reagent-name-osmium
+  group: Elements
+  desc: reagent-desc-osmium
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#5a6a8a"
+  specificHeat: 0.13
+  meltingPoint: 3033.0
+  boilingPoint: 5012.0
+
+- type: reagent
+  id: Iridium
+  name: reagent-name-iridium
+  group: Elements
+  desc: reagent-desc-iridium
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#9aa0ab"
+  specificHeat: 0.13
+  meltingPoint: 2446.0
+  boilingPoint: 4428.0
+
+- type: reagent
+  id: Platinum
+  name: reagent-name-platinum
+  group: Elements
+  desc: reagent-desc-platinum
+  physicalDesc: reagent-physical-desc-shiny
+  flavor: metallic
+  color: "#d0d0d8"
+  specificHeat: 0.13
+  meltingPoint: 1768.3
+  boilingPoint: 3825.0
+
+- type: reagent
+  id: Thallium
+  name: reagent-name-thallium
+  group: Elements
+  desc: reagent-desc-thallium
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#a89a8c"
+  specificHeat: 0.13
+  meltingPoint: 304.0
+  boilingPoint: 1473.0
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:HealthChange
+        damage:
+          types:
+            Poison: 2.0
+
+- type: reagent
+  id: Lead
+  name: reagent-name-lead
+  group: Elements
+  desc: reagent-desc-lead
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#5a5f6b"
+  specificHeat: 0.13
+  meltingPoint: 327.5
+  boilingPoint: 1749.0
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:HealthChange
+        damage:
+          types:
+            Poison: 1.0
+      - !type:ModifyStatusEffect
+        effectProto: StatusEffectScrambled
+        type: Update
+
+- type: reagent
+  id: Bismuth
+  name: reagent-name-bismuth
+  group: Elements
+  desc: reagent-desc-bismuth
+  physicalDesc: reagent-physical-desc-crystalline
+  flavor: metallic
+  color: "#c48bb0"
+  specificHeat: 0.12
+  meltingPoint: 271.4
+  boilingPoint: 1564.0
+
+# ==========================================================================
+# Rare-earth metals (lanthanides + thorium)
+# ==========================================================================
+- type: reagent
+  id: Lanthanum
+  name: reagent-name-lanthanum
+  group: Elements
+  desc: reagent-desc-lanthanum
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#a8b0b8"
+  specificHeat: 0.20
+  meltingPoint: 920.0
+  boilingPoint: 3464.0
+
+- type: reagent
+  id: Cerium
+  name: reagent-name-cerium
+  group: Elements
+  desc: reagent-desc-cerium
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#b0aa98"
+  specificHeat: 0.19
+  meltingPoint: 795.0
+  boilingPoint: 3443.0
+
+- type: reagent
+  id: Praseodymium
+  name: reagent-name-praseodymium
+  group: Elements
+  desc: reagent-desc-praseodymium
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#a8b89a"
+  specificHeat: 0.19
+  meltingPoint: 935.0
+  boilingPoint: 3520.0
+
+- type: reagent
+  id: Neodymium
+  name: reagent-name-neodymium
+  group: Elements
+  desc: reagent-desc-neodymium
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#b0a0b0"
+  specificHeat: 0.19
+  meltingPoint: 1024.0
+  boilingPoint: 3074.0
+
+- type: reagent
+  id: Samarium
+  name: reagent-name-samarium
+  group: Elements
+  desc: reagent-desc-samarium
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#b5a89a"
+  specificHeat: 0.20
+  meltingPoint: 1072.0
+  boilingPoint: 1794.0
+
+- type: reagent
+  id: Europium
+  name: reagent-name-europium
+  group: Elements
+  desc: reagent-desc-europium
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#b8a0a0"
+  specificHeat: 0.18
+  meltingPoint: 826.0
+  boilingPoint: 1529.0
+
+- type: reagent
+  id: Gadolinium
+  name: reagent-name-gadolinium
+  group: Elements
+  desc: reagent-desc-gadolinium
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#a5aab2"
+  specificHeat: 0.24
+  meltingPoint: 1312.0
+  boilingPoint: 3273.0
+
+- type: reagent
+  id: Terbium
+  name: reagent-name-terbium
+  group: Elements
+  desc: reagent-desc-terbium
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#a0a8a5"
+  specificHeat: 0.18
+  meltingPoint: 1356.0
+  boilingPoint: 3230.0
+
+- type: reagent
+  id: Dysprosium
+  name: reagent-name-dysprosium
+  group: Elements
+  desc: reagent-desc-dysprosium
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#9aa5a8"
+  specificHeat: 0.17
+  meltingPoint: 1407.0
+  boilingPoint: 2567.0
+
+- type: reagent
+  id: Holmium
+  name: reagent-name-holmium
+  group: Elements
+  desc: reagent-desc-holmium
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#a2a8b0"
+  specificHeat: 0.16
+  meltingPoint: 1461.0
+  boilingPoint: 2720.0
+
+- type: reagent
+  id: Erbium
+  name: reagent-name-erbium
+  group: Elements
+  desc: reagent-desc-erbium
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#b0a0a8"
+  specificHeat: 0.17
+  meltingPoint: 1529.0
+  boilingPoint: 2868.0
+
+- type: reagent
+  id: Thulium
+  name: reagent-name-thulium
+  group: Elements
+  desc: reagent-desc-thulium
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#a8a8b0"
+  specificHeat: 0.16
+  meltingPoint: 1545.0
+  boilingPoint: 1950.0
+
+- type: reagent
+  id: Ytterbium
+  name: reagent-name-ytterbium
+  group: Elements
+  desc: reagent-desc-ytterbium
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#a0a5aa"
+  specificHeat: 0.15
+  meltingPoint: 824.0
+  boilingPoint: 1196.0
+
+- type: reagent
+  id: Lutetium
+  name: reagent-name-lutetium
+  group: Elements
+  desc: reagent-desc-lutetium
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#9aa0a8"
+  specificHeat: 0.15
+  meltingPoint: 1652.0
+  boilingPoint: 3402.0
+
+- type: reagent
+  id: Thorium
+  name: reagent-name-thorium
+  group: Elements
+  parent: Uranium
+  desc: reagent-desc-thorium
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#8a9a8f"
+  specificHeat: 0.11
+  meltingPoint: 1750.0
+  boilingPoint: 4788.0
+
+# ==========================================================================
+# Halogens
+# ==========================================================================
+- type: reagent
+  id: Bromine
+  name: reagent-name-bromine
+  group: Elements
+  desc: reagent-desc-bromine
+  physicalDesc: reagent-physical-desc-dark-brown
+  flavor: bitter
+  color: "#7a2a12"
+  specificHeat: 0.47
+  meltingPoint: -7.2
+  boilingPoint: 58.8
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:HealthChange
+        damage:
+          types:
+            Caustic: 0.5
+            Poison: 0.5
+
+# ==========================================================================
+# Noble gases
+# ==========================================================================
+- type: reagent
+  id: Helium
+  name: reagent-name-helium
+  group: Elements
+  desc: reagent-desc-helium
+  physicalDesc: reagent-physical-desc-gaseous
+  flavor: bitter
+  color: "#e8d8f0"
+  specificHeat: 5.19
+  meltingPoint: -272.2
+  boilingPoint: -268.9
+
+- type: reagent
+  id: Neon
+  name: reagent-name-neon
+  group: Elements
+  desc: reagent-desc-neon
+  physicalDesc: reagent-physical-desc-gaseous
+  flavor: bitter
+  color: "#ff6a4d"
+  specificHeat: 1.03
+  meltingPoint: -248.6
+  boilingPoint: -246.1
+
+- type: reagent
+  id: Argon
+  name: reagent-name-argon
+  group: Elements
+  desc: reagent-desc-argon
+  physicalDesc: reagent-physical-desc-gaseous
+  flavor: bitter
+  color: "#b08fd6"
+  specificHeat: 0.52
+  meltingPoint: -189.3
+  boilingPoint: -185.8
+
+- type: reagent
+  id: Krypton
+  name: reagent-name-krypton
+  group: Elements
+  desc: reagent-desc-krypton
+  physicalDesc: reagent-physical-desc-gaseous
+  flavor: bitter
+  color: "#8fb8d6"
+  specificHeat: 0.25
+  meltingPoint: -157.4
+  boilingPoint: -153.4
+
+- type: reagent
+  id: Xenon
+  name: reagent-name-xenon
+  group: Elements
+  desc: reagent-desc-xenon
+  physicalDesc: reagent-physical-desc-gaseous
+  flavor: bitter
+  color: "#6a8fd0"
+  specificHeat: 0.16
+  meltingPoint: -111.8
+  boilingPoint: -108.1
+  metabolisms:
+    Respiration:
+      effects:
+      - !type:ModifyStatusEffect
+        minScale: 2
+        effectProto: StatusEffectForcedSleeping
+        time: 3
+        type: Update
+
+- type: reagent
+  id: Radon
+  name: reagent-name-radon
+  group: Elements
+  desc: reagent-desc-radon
+  physicalDesc: reagent-physical-desc-gaseous
+  flavor: bitter
+  color: "#7fd0a0"
+  specificHeat: 0.09
+  meltingPoint: -71.0
+  boilingPoint: -61.7
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:HealthChange
+        damage:
+          types:
+            Radiation: 2.0
+    Respiration:
+      effects:
+      - !type:HealthChange
+        ignoreResistances: true
+        damage:
+          types:
+            Radiation: 1.0
+
+# ==========================================================================
+# Other metals / metalloids / nonmetals
+# ==========================================================================
+- type: reagent
+  id: Boron
+  name: reagent-name-boron
+  group: Elements
+  desc: reagent-desc-boron
+  physicalDesc: reagent-physical-desc-powdery
+  flavor: bitter
+  color: "#8a6a4a"
+  specificHeat: 1.03
+  meltingPoint: 2076.0
+  boilingPoint: 3927.0
+
+- type: reagent
+  id: Gallium
+  name: reagent-name-gallium
+  group: Elements
+  desc: reagent-desc-gallium
+  physicalDesc: reagent-physical-desc-shiny
+  flavor: metallic
+  color: "#c0c4cc"
+  specificHeat: 0.37
+  meltingPoint: 29.8
+  boilingPoint: 2204.0
+
+- type: reagent
+  id: Germanium
+  name: reagent-name-germanium
+  group: Elements
+  desc: reagent-desc-germanium
+  physicalDesc: reagent-physical-desc-crystalline
+  flavor: metallic
+  color: "#8a8f96"
+  specificHeat: 0.32
+  meltingPoint: 938.3
+  boilingPoint: 2833.0
+
+- type: reagent
+  id: Arsenic
+  name: reagent-name-arsenic
+  group: Elements
+  desc: reagent-desc-arsenic
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#7a7f85"
+  specificHeat: 0.33
+  meltingPoint: 817.0
+  boilingPoint: 614.0 # sublimes
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:HealthChange
+        damage:
+          types:
+            Poison: 2.0
+
+- type: reagent
+  id: Selenium
+  name: reagent-name-selenium
+  group: Elements
+  desc: reagent-desc-selenium
+  physicalDesc: reagent-physical-desc-powdery
+  flavor: bitter
+  color: "#a04a3a"
+  specificHeat: 0.32
+  meltingPoint: 221.0
+  boilingPoint: 685.0
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:HealthChange
+        damage:
+          types:
+            Poison: 0.8
+
+- type: reagent
+  id: Tin
+  name: reagent-name-tin
+  group: Elements
+  desc: reagent-desc-tin
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#b8bcc0"
+  specificHeat: 0.23
+  meltingPoint: 231.9
+  boilingPoint: 2602.0
+
+- type: reagent
+  id: Antimony
+  name: reagent-name-antimony
+  group: Elements
+  desc: reagent-desc-antimony
+  physicalDesc: reagent-physical-desc-metallic
+  flavor: metallic
+  color: "#9a8fa0"
+  specificHeat: 0.21
+  meltingPoint: 630.6
+  boilingPoint: 1587.0
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:HealthChange
+        damage:
+          types:
+            Poison: 0.8
+
+- type: reagent
+  id: Tellurium
+  name: reagent-name-tellurium
+  group: Elements
+  desc: reagent-desc-tellurium
+  physicalDesc: reagent-physical-desc-crystalline
+  flavor: metallic
+  color: "#8a95a0"
+  specificHeat: 0.20
+  meltingPoint: 449.5
+  boilingPoint: 988.0
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:HealthChange
+        damage:
+          types:
+            Poison: 0.6
+
+- type: reagent
+  id: Indium
+  name: reagent-name-indium
+  group: Elements
+  desc: reagent-desc-indium
+  physicalDesc: reagent-physical-desc-shiny
+  flavor: metallic
+  color: "#b0b8c8"
+  specificHeat: 0.23
+  meltingPoint: 156.6
+  boilingPoint: 2072.0
+
+# ==========================================================================
+# Core inorganic compounds
+# ==========================================================================
+- type: reagent
+  id: HydrochloricAcid
+  name: reagent-name-hydrochloric-acid
+  group: Chemicals
+  desc: reagent-desc-hydrochloric-acid
+  physicalDesc: reagent-physical-desc-acidic
+  flavor: bitter
+  color: "#d8e8a0"
+  specificHeat: 3.0
+  meltingPoint: -114.2
+  boilingPoint: -85.1
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:HealthChange
+        damage:
+          types:
+            Caustic: 1.5
+
+- type: reagent
+  id: SulfuricAcid
+  name: reagent-name-sulfuric-acid
+  group: Chemicals
+  desc: reagent-desc-sulfuric-acid
+  physicalDesc: reagent-physical-desc-acidic
+  flavor: bitter
+  color: "#e8d878"
+  specificHeat: 1.4
+  meltingPoint: 10.3
+  boilingPoint: 337.0
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:HealthChange
+        damage:
+          types:
+            Caustic: 2.0
+
+- type: reagent
+  id: NitricAcid
+  name: reagent-name-nitric-acid
+  group: Chemicals
+  desc: reagent-desc-nitric-acid
+  physicalDesc: reagent-physical-desc-acidic
+  flavor: bitter
+  color: "#e8c8a0"
+  specificHeat: 1.7
+  meltingPoint: -42.0
+  boilingPoint: 83.0
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:HealthChange
+        damage:
+          types:
+            Caustic: 1.5
+            Poison: 0.5
+
+- type: reagent
+  id: SodiumHydroxide
+  name: reagent-name-sodium-hydroxide
+  group: Chemicals
+  desc: reagent-desc-sodium-hydroxide
+  physicalDesc: reagent-physical-desc-alkaline
+  flavor: alkaline
+  color: "#e8e8e0"
+  specificHeat: 1.5
+  meltingPoint: 318.0
+  boilingPoint: 1388.0
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:HealthChange
+        damage:
+          types:
+            Caustic: 1.5
+
+- type: reagent
+  id: PotassiumHydroxide
+  name: reagent-name-potassium-hydroxide
+  group: Chemicals
+  desc: reagent-desc-potassium-hydroxide
+  physicalDesc: reagent-physical-desc-alkaline
+  flavor: alkaline
+  color: "#e0dcd0"
+  specificHeat: 1.2
+  meltingPoint: 360.0
+  boilingPoint: 1327.0
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:HealthChange
+        damage:
+          types:
+            Caustic: 1.5
+
+- type: reagent
+  id: HydrogenPeroxide
+  name: reagent-name-hydrogen-peroxide
+  group: Chemicals
+  desc: reagent-desc-hydrogen-peroxide
+  physicalDesc: reagent-physical-desc-acidic
+  flavor: bitter
+  color: "#d0e8f0"
+  specificHeat: 2.6
+  meltingPoint: -0.4
+  boilingPoint: 150.2
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:HealthChange
+        damage:
+          types:
+            Caustic: 0.5
+
+- type: reagent
+  id: SodiumChloride
+  name: reagent-name-sodium-chloride
+  group: Chemicals
+  desc: reagent-desc-sodium-chloride
+  physicalDesc: reagent-physical-desc-crystalline
+  flavor: salty
+  color: "#f0f0f0"
+  specificHeat: 0.86
+  meltingPoint: 801.0
+  boilingPoint: 1413.0
+
+- type: reagent
+  id: CalciumCarbonate
+  name: reagent-name-calcium-carbonate
+  group: Chemicals
+  desc: reagent-desc-calcium-carbonate
+  physicalDesc: reagent-physical-desc-powdery
+  flavor: bitter
+  color: "#e8e4d8"
+  specificHeat: 0.82
+  meltingPoint: 825.0 # decomposes
+  boilingPoint: 825.0
+
+- type: reagent
+  id: Methane
+  name: reagent-name-methane
+  group: Chemicals
+  desc: reagent-desc-methane
+  physicalDesc: reagent-physical-desc-odorless
+  flavor: bitter
+  color: "#c8d8e0"
+  specificHeat: 2.2
+  meltingPoint: -182.5
+  boilingPoint: -161.5
+  tileReactions:
+  - !type:FlammableTileReaction
+    temperatureMultiplier: 1.0
+  reactiveEffects:
+    Flammable:
+      methods: [ Touch ]
+      effects:
+      - !type:Flammable
