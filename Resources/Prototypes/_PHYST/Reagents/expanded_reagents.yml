@@ -990,25 +990,6 @@
             Poison: 0.5
 
 - type: reagent
-  id: SodiumHydroxide
-  name: reagent-name-sodium-hydroxide
-  group: Chemicals
-  desc: reagent-desc-sodium-hydroxide
-  physicalDesc: reagent-physical-desc-alkaline
-  flavor: alkaline
-  color: "#e8e8e0"
-  specificHeat: 1.5
-  meltingPoint: 318.0
-  boilingPoint: 1388.0
-  metabolisms:
-    Bloodstream:
-      effects:
-      - !type:HealthChange
-        damage:
-          types:
-            Caustic: 1.5
-
-- type: reagent
   id: PotassiumHydroxide
   name: reagent-name-potassium-hydroxide
   group: Chemicals
