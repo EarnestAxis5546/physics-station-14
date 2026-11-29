@@ -91,9 +91,6 @@ reagent-desc-platinum = A dense, malleable, silvery-white precious metal used in
 reagent-name-thallium = thallium
 reagent-desc-thallium = A soft, grey metal once called "the poisoner's poison." Extremely toxic and tasteless.
 
-reagent-name-lead = lead
-reagent-desc-lead = A heavy, soft, bluish-grey metal. A potent neurotoxin that accumulates in the body.
-
 reagent-name-bismuth = bismuth
 reagent-desc-bismuth = A brittle, silvery-white metal that forms iridescent rainbow crystals. Unusually non-toxic for a heavy metal.
 

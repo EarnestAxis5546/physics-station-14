@@ -470,27 +470,6 @@
           types:
             Poison: 2.0
 
-- type: reagent
-  id: Lead
-  name: reagent-name-lead
-  group: Elements
-  desc: reagent-desc-lead
-  physicalDesc: reagent-physical-desc-metallic
-  flavor: metallic
-  color: "#5a5f6b"
-  specificHeat: 0.13
-  meltingPoint: 327.5
-  boilingPoint: 1749.0
-  metabolisms:
-    Bloodstream:
-      effects:
-      - !type:HealthChange
-        damage:
-          types:
-            Poison: 1.0
-      - !type:ModifyStatusEffect
-        effectProto: StatusEffectScrambled
-        type: Update
 
 - type: reagent
   id: Bismuth
