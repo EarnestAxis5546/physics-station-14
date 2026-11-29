@@ -970,25 +970,6 @@
             Caustic: 1.5
 
 - type: reagent
-  id: SulfuricAcid
-  name: reagent-name-sulfuric-acid
-  group: Chemicals
-  desc: reagent-desc-sulfuric-acid
-  physicalDesc: reagent-physical-desc-acidic
-  flavor: bitter
-  color: "#e8d878"
-  specificHeat: 1.4
-  meltingPoint: 10.3
-  boilingPoint: 337.0
-  metabolisms:
-    Bloodstream:
-      effects:
-      - !type:HealthChange
-        damage:
-          types:
-            Caustic: 2.0
-
-- type: reagent
   id: NitricAcid
   name: reagent-name-nitric-acid
   group: Chemicals

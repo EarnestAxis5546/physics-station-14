@@ -1,9 +1,6 @@
 reagent-name-hydrochloric-acid = hydrochloric acid
 reagent-desc-hydrochloric-acid = A colorless, fuming solution of hydrogen chloride in water. A strong, corrosive mineral acid.
 
-reagent-name-sulfuric-acid = sulfuric acid
-reagent-desc-sulfuric-acid = A dense, oily, highly corrosive mineral acid. Chars organic matter on contact.
-
 reagent-name-nitric-acid = nitric acid
 reagent-desc-nitric-acid = A colorless, fuming, highly corrosive mineral acid and powerful oxidizer. Stains skin yellow.
 
